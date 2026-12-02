@@ -1,0 +1,7 @@
+*.class
+bin/
+out/
+obj/
+__pycache__/
+*.exe
+*.o

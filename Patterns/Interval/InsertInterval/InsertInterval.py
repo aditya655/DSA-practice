@@ -1,0 +1,10 @@
+"""
+LeetCode 57 - Insert Interval
+Category: Interval
+"""
+from typing import List, Optional
+
+
+class Solution:
+    def insert(self, intervals: List[List[int]], newInterval: List[int]) -> List[List[int]]:
+        pass

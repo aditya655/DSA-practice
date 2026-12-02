@@ -1,0 +1,10 @@
+"""
+LeetCode 39 - Combination Sum
+Category: Backtracking
+"""
+from typing import List, Optional
+
+
+class Solution:
+    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:
+        pass

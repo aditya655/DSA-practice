@@ -1,0 +1,10 @@
+"""
+LeetCode 200 - Number of Islands
+Category: Graph
+"""
+from typing import List, Optional
+
+
+class Solution:
+    def numIslands(self, grid: List[List[str]]) -> int:
+        pass

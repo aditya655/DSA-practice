@@ -1,0 +1,8 @@
+{
+    // Java: each problem folder is its own package (e.g. Array.TwoSum),
+    // so the many `class Solution` files don't clash with each other.
+    "java.project.sourcePaths": [
+        "Data Structures",
+        "Patterns"
+    ]
+}
