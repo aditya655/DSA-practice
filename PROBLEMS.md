@@ -7,7 +7,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | Done | # | Problem | Folder |
 |---|---|---|---|
 | [ ] | 1 | Two Sum | [TwoSum](Data%20Structures/Array/TwoSum) |
-| [ ] | 217 | Contains Duplicate | [ContainsDuplicate](Data%20Structures/Array/ContainsDuplicate) |
+| [X] | 217 | Contains Duplicate | [ContainsDuplicate](Data%20Structures/Array/ContainsDuplicate) |
 | [ ] | 238 | Product of Array Except Self | [ProductOfArrayExceptSelf](Data%20Structures/Array/ProductOfArrayExceptSelf) |
 | [ ] | 128 | Longest Consecutive Sequence | [LongestConsecutiveSequence](Data%20Structures/Array/LongestConsecutiveSequence) |
 | [ ] | 169 | Majority Element | [MajorityElement](Data%20Structures/Array/MajorityElement) |
