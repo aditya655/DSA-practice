@@ -3,6 +3,10 @@
     // so the many `class Solution` files don't clash with each other.
     "java.project.sourcePaths": [
         "Data Structures",
-        "Patterns"
-    ]
+        "Patterns",
+       
+    ],
+     "editor.inlineSuggest.enabled": false,
+        "github.copilot.enable": { "*": false },
+        "editor.codeLens": false
 }
