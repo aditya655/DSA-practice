@@ -1,6 +1,28 @@
 // LeetCode 21 - Merge Two Sorted Lists
 // Category: LinkedList
 // On LeetCode, paste from the "class" line down (leave out package/import lines).
+
+/*
+You're given the heads of two sorted linked lists, list1 and list2. Merge them into one sorted list by splicing together the existing nodes, and return the head of the merged list.
+
+Examples
+
+Input:  list1 = [1, 2, 4], list2 = [1, 3, 4]
+Output: [1, 1, 2, 3, 4, 4]
+
+Input:  list1 = [], list2 = []
+Output: []
+
+Input:  list1 = [], list2 = [0]
+Output: [0]
+
+Constraints
+
+0 ≤ number of nodes in each list ≤ 50
+-100 ≤ Node.val ≤ 100
+Both lists are sorted in non-decreasing order.
+*/
+
 package LinkedList.MergeTwoSortedLists;
 
 import java.util.*;
