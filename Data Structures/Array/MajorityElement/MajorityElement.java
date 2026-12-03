@@ -27,6 +27,24 @@ import java.util.*;
 
 class Solution {
     public int majorityElement(int[] nums) {
-        return 0; // TODO
+        HashMap<Integer,Integer> freq = new HashMap<>();
+        for(int num:nums){
+            if(!freq.containsKey(num))
+             freq.put(num,1);
+            else{
+                freq.put(num,freq.get(num) + 1);
+            }
+        }
+
+        int maxCount = Collections.max(freq.values());
+        int key = 0;
+
+        for(Map.Entry<Integer,Integer> entry: freq.entrySet()){
+            if(entry.getValue() == maxCount){
+                key = entry.getKey();
+                return entry.getKey();
+            }
+        }
+        return key; 
     }
 }

@@ -24,4 +24,18 @@ from typing import List, Optional
 
 class Solution:
     def majorityElement(self, nums: List[int]) -> int:
-        pass
+        freq = {}
+        for num in nums:
+            if num not in freq:
+             freq[num] = 1
+            else:
+             freq[num] += 1
+            
+        maxCount = max(freq.values())
+        key = 0
+
+        for k,v in freq.items():
+            if(v == maxCount):
+                key = k
+                return k
+        return key; 
