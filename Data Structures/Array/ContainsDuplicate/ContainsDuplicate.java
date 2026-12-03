@@ -28,12 +28,12 @@ import java.util.HashSet;
 
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> seen = new HashSet<Integer>();
+        HashSet<Integer> seen = new HashSet<>();
         for(int num:nums){
-            if(seen.contains(num))
+            if(!seen.add(num))
                 return true;
-            seen.add(num);
         }
         return false;
+       
     }
 }
