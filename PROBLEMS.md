@@ -11,7 +11,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [ ] | 238 | Product of Array Except Self | [ProductOfArrayExceptSelf](Data%20Structures/Array/ProductOfArrayExceptSelf) |
 | [ ] | 128 | Longest Consecutive Sequence | [LongestConsecutiveSequence](Data%20Structures/Array/LongestConsecutiveSequence) |
 | [X ] | 169 | Majority Element | [MajorityElement](Data%20Structures/Array/MajorityElement) |
-| [ ] | 88 | Merge Sorted Array | [MergeSortedArray](Data%20Structures/Array/MergeSortedArray) |
+| [X ] | 88 | Merge Sorted Array | [MergeSortedArray](Data%20Structures/Array/MergeSortedArray) |
 | [ ] | 41 | First Missing Positive | [FirstMissingPositive](Data%20Structures/Array/FirstMissingPositive) |
 | [ ] | 287 | Find the Duplicate Number | [FindTheDuplicateNumber](Data%20Structures/Array/FindTheDuplicateNumber) |
 | [ ] | 31 | Next Permutation | [NextPermutation](Data%20Structures/Array/NextPermutation) |
