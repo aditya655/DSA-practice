@@ -20,7 +20,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 
 | Done | # | Problem | Folder |
 |---|---|---|---|
-| [ ] | 242 | Valid Anagram | [ValidAnagram](Data%20Structures/String/ValidAnagram) |
+| [ X] | 242 | Valid Anagram | [ValidAnagram](Data%20Structures/String/ValidAnagram) |
 | [ ] | 49 | Group Anagrams | [GroupAnagrams](Data%20Structures/String/GroupAnagrams) |
 | [ ] | 13 | Roman to Integer | [RomanToInteger](Data%20Structures/String/RomanToInteger) |
 | [ ] | 14 | Longest Common Prefix | [LongestCommonPrefix](Data%20Structures/String/LongestCommonPrefix) |

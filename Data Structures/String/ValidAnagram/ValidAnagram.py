@@ -24,4 +24,16 @@ from typing import List, Optional
 
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        pass
+        counts = [0] * 26
+        if len(s) != len(t):
+            return False
+
+        for cs,ct in zip(s,t):
+            counts[ord(cs) - ord('a')] += 1
+            counts[ord(ct) - ord('a')] -= 1
+
+        for count in counts:
+            if count != 0:
+                return False
+
+        return True
