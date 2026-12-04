@@ -41,8 +41,6 @@ class Solution {
             if(map[i] != 0)
                 return false;
         }
-        
-
         return true;
     }
 }

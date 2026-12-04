@@ -50,7 +50,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 
 | Done | # | Problem | Folder |
 |---|---|---|---|
-| [ ] | 20 | Valid Parentheses | [ValidParentheses](Data%20Structures/Stack/ValidParentheses) |
+| [X] | 20 | Valid Parentheses | [ValidParentheses](Data%20Structures/Stack/ValidParentheses) |
 | [ ] | 155 | Min Stack | [MinStack](Data%20Structures/Stack/MinStack) |
 | [ ] | 150 | Evaluate Reverse Polish Notation | [EvaluateReversePolishNotation](Data%20Structures/Stack/EvaluateReversePolishNotation) |
 | [ ] | 739 | Daily Temperatures | [DailyTemperatures](Data%20Structures/Stack/DailyTemperatures) |

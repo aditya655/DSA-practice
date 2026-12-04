@@ -39,6 +39,22 @@ import java.util.*;
 
 class Solution {
     public boolean isValid(String s) {
-        return false; // TODO
+        HashMap<Character,Character> pairs = new HashMap<>();
+        pairs.put(')','(');
+        pairs.put(']','['); 
+        pairs.put('}','{');
+
+        Deque<Character> stack = new ArrayDeque<>();
+        for(char c: s.toCharArray()){
+            if(pairs.containsKey(c)){
+                if(stack.isEmpty()) return false;
+                char top = stack.pop();
+                if(top != pairs.get(c)) return false;
+            }
+            else{
+                stack.push(c);
+            }
+        }
+        return stack.isEmpty(); 
     }
 }
