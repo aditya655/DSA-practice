@@ -36,6 +36,27 @@ import java.util.*;
 
 class Solution {
     public int romanToInt(String s) {
-        return 0; // TODO
+        HashMap<Character,Integer> nuMap = new HashMap<Character,Integer>();
+        nuMap.put('I',1);
+        nuMap.put('V',5);
+        nuMap.put('X',10);
+        nuMap.put('L',50);
+        nuMap.put('C',100);
+        nuMap.put('D',500);
+        nuMap.put('M',1000);
+        int value = 0;
+
+        for(int i = 0; i < s.length(); i++){
+            if( i + 1 < s.length() && (nuMap.get(s.charAt(i)) < nuMap.get(s.charAt(i+1))) ){
+                value += (nuMap.get(s.charAt(i+1)) - nuMap.get(s.charAt(i)));
+                i += 1;
+            }
+                
+            else{
+                value += nuMap.get(s.charAt(i));
+            }
+
+        }
+        return value; 
     }
 }

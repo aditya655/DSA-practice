@@ -33,4 +33,13 @@ from typing import List, Optional
 
 class Solution:
     def romanToInt(self, s: str) -> int:
-        pass
+        nuMap = {'I':1, 'V':5,'X':10,'L':50,'C':100,'D':500,'M':1000}
+        value = 0
+
+        for i,ch in enumerate(s):
+            if  i + 1 < len(s) and nuMap[ch] < nuMap[s[i+1]]:
+             value -= nuMap[ch]
+             i += 1 
+            else:
+             value += nuMap[ch]
+        return value
