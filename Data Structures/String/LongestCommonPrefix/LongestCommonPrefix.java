@@ -26,6 +26,14 @@ import java.util.*;
 
 class Solution {
     public String longestCommonPrefix(String[] strs) {
-        return ""; // TODO
+        String ref = strs[0];
+        for(int j = 0; j < ref.length(); j++){
+            char c = ref.charAt(j);
+            for(String s: strs){
+                if(j >= s.length() || s.charAt(j)  != c)
+                    return ref.substring(0,j);
+            }
+        }
+        return ref;
     }
 }

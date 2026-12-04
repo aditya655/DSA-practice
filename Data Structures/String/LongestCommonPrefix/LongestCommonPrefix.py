@@ -23,4 +23,10 @@ from typing import List, Optional
 
 class Solution:
     def longestCommonPrefix(self, strs: List[str]) -> str:
-        pass
+        ref = strs[0]
+        for j in range(len(ref)):
+            c = ref[j]
+            for s in strs:
+                if j >= s.length() or s[j] != c:
+                    return ref[:j]
+        return ref
