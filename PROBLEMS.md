@@ -78,7 +78,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [ ] | 1086 | High Five | [HighFive](Data%20Structures/PriorityQueue/HighFive) |
 | [ ] | 973 | K Closest Points to Origin | [KClosestPointsToOrigin](Data%20Structures/PriorityQueue/KClosestPointsToOrigin) |
 | [ ] | 215 | Kth Largest Element in an Array | [KthLargestElementInAnArray](Data%20Structures/PriorityQueue/KthLargestElementInAnArray) |
-| [ ] | 347 | Top K Frequent Elements | [TopKFrequentElements](Data%20Structures/PriorityQueue/TopKFrequentElements) |
+| [X] | 347 | Top K Frequent Elements | [TopKFrequentElements](Data%20Structures/PriorityQueue/TopKFrequentElements) |
 | [ ] | 621 | Task Scheduler | [TaskScheduler](Data%20Structures/PriorityQueue/TaskScheduler) |
 | [ ] | 295 | Find Median from Data Stream | [FindMedianFromDataStream](Data%20Structures/PriorityQueue/FindMedianFromDataStream) |
 
