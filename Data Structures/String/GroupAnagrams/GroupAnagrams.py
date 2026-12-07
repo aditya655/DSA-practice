@@ -26,4 +26,13 @@ from typing import List, Optional
 
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        pass
+        freq = {}
+        for word in strs:
+            alphabet = [0] * 26
+            for c in word:
+                alphabet[ord(c) - ord('a')] += 1
+            key = tuple(alphabet)
+            if key not in freq:
+                freq[key] = []
+            freq[key].append(word)
+        return list(freq.values())

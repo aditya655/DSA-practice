@@ -29,6 +29,20 @@ import java.util.*;
 
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
-        return new ArrayList<>(); // TODO
+        List<List<String>> groupAnagram = new ArrayList<>();
+        HashMap<String,List<String>> freq = new HashMap<>();
+
+        for(int i = 0; i < strs.length; i++){
+            int[] alphabet = new int[26];
+            for(int j = 0; j < strs[i].length(); j++){
+                alphabet[strs[i].charAt(j) - 'a']++;
+            }
+            String key = Arrays.toString(alphabet);
+            if(!freq.containsKey(key))
+                freq.put(key, new ArrayList<String>());
+            freq.get(key).add(strs[i]);
+        }
+        groupAnagram.addAll(freq.values());
+        return groupAnagram; 
     }
 }
