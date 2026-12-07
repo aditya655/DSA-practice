@@ -164,7 +164,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 
 | Done | # | Problem | Folder |
 |---|---|---|---|
-| [ ] | 121 | Best Time to Buy and Sell Stock | [BestTimeToBuyAndSellStock](Patterns/SlidingWindow/BestTimeToBuyAndSellStock) |
+| [X ] | 121 | Best Time to Buy and Sell Stock | [BestTimeToBuyAndSellStock](Patterns/SlidingWindow/BestTimeToBuyAndSellStock) |
 | [ ] | 3 | Longest Substring Without Repeating Characters | [LongestSubstringWithoutRepeatingCharacters](Patterns/SlidingWindow/LongestSubstringWithoutRepeatingCharacters) |
 | [ ] | 424 | Longest Repeating Character Replacement | [LongestRepeatingCharacterReplacement](Patterns/SlidingWindow/LongestRepeatingCharacterReplacement) |
 | [ ] | 567 | Permutation in String | [PermutationInString](Patterns/SlidingWindow/PermutationInString) |

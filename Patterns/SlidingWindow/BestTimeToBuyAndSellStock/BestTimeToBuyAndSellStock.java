@@ -30,6 +30,17 @@ import java.util.*;
 
 class Solution {
     public int maxProfit(int[] prices) {
-        return 0; // TODO
+        int buy = 0, sell = 1;
+        int maxProfit = 0;
+
+       for(int i = 0; i < prices.length-1; i++){
+           if(prices[buy] > prices[sell])
+             buy = sell;
+           
+           else
+             maxProfit = Math.max(prices[sell] - prices[buy], maxProfit);
+           sell++;
+       }
+       return maxProfit; 
     }
 }
