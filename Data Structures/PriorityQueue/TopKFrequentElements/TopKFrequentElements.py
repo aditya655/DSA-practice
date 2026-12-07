@@ -24,8 +24,19 @@ The answer is unique.
 Follow-up: your algorithm's time complexity must be better than O(n log n).
 """
 from typing import List, Optional
+import heapq
 
 
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
-        pass
+        count = {}
+        minHeap = []
+
+        for num in nums:
+           count[num] = count.get(num,0) + 1
+        for num,freq in count.items():
+            heapq.heappush(minHeap, (freq,num))
+            if len(minHeap) > k:
+               heapq.heappop(minHeap)
+        return [num for freq, num in minHeap]
+    

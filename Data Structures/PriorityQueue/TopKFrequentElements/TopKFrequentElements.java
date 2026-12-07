@@ -31,6 +31,21 @@ import java.util.*;
 
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-        return new int[0]; // TODO
+        int[] mostFrequent = new int[k];
+        Map<Integer,Integer> count = new HashMap<>();
+        PriorityQueue<Integer> minHeap = new PriorityQueue<>((a,b) -> count.get(a) - count.get(b));
+
+        for(int num: nums)
+           count.put(num,count.getOrDefault(num,0) + 1);
+        for(int num: count.keySet()){
+            minHeap.add(num);
+            if(minHeap.size() > k){
+                minHeap.poll();
+            }
+        }
+
+        for(int i = 0; i < k; i++)
+            mostFrequent[i] = minHeap.poll();
+        return mostFrequent;
     }
 }
