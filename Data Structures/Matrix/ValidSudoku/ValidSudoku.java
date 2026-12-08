@@ -39,6 +39,30 @@ import java.util.*;
 
 class Solution {
     public boolean isValidSudoku(char[][] board) {
-        return false; // TODO
+        // One "seen" set per row, per column and per 3x3 box: 27 in total.
+        List<Set<Character>> rows = new ArrayList<>();
+        List<Set<Character>> cols = new ArrayList<>();
+        List<Set<Character>> boxes = new ArrayList<>();
+        for(int k = 0; k < 9; k++){
+            rows.add(new HashSet<>());
+            cols.add(new HashSet<>());
+            boxes.add(new HashSet<>());
+        }
+
+        for(int i = 0; i < 9; i++){
+            for(int j = 0; j < 9; j++){
+                char c = board[i][j];
+                if(c == '.') continue;
+
+                // i/3 picks the band of boxes (top/middle/bottom),
+                // j/3 picks the box within that band (left/middle/right).
+                int box = (i / 3) * 3 + (j / 3);
+
+                // add() returns false if c was already in the set: a duplicate.
+                if(!rows.get(i).add(c) || !cols.get(j).add(c) || !boxes.get(box).add(c))
+                    return false;
+            }
+        }
+        return true;
     }
 }
