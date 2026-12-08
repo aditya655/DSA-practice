@@ -27,4 +27,21 @@ from typing import List, Optional
 
 class Solution:
     def longestConsecutive(self, nums: List[int]) -> int:
-        pass
+        if not nums: return 0
+
+        longest = 1
+        current = 1
+        num_set = set(nums)
+
+        for num in num_set:
+            # Only start a walk from the first number of a chain.
+            # If num-1 exists, num is in the middle of a chain that
+            # will be walked from its real start, so skip it.
+            if num-1 in num_set: continue
+            current = 1
+            cur_num = num
+            while cur_num + 1 in num_set:
+                cur_num += 1
+                current += 1
+                longest = max(longest,current)  
+        return longest 

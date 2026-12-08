@@ -30,6 +30,29 @@ import java.util.*;
 
 class Solution {
     public int longestConsecutive(int[] nums) {
-        return 0; // TODO
+        if(nums.length == 0) return 0;
+
+        int max = 1;
+        int current = 1;
+        Set<Integer> set = new HashSet<>();
+
+        for(int num:nums)
+            set.add(num);
+
+        for(int num:set){
+            // Only start a walk from the first number of a chain.
+            // If num-1 exists, num is in the middle of a chain that
+            // will be walked from its real start, so skip it.
+            if(set.contains(num-1)) continue;
+
+            current = 1;
+            int next = num;
+            while(set.contains(next+1)){
+                next++;
+                current++;
+                max = Integer.max(max,current);  
+            }
+        }
+        return max; 
     }
 }
