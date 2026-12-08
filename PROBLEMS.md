@@ -8,7 +8,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 |---|---|---|---|
 | [X ] | 1 | Two Sum | [TwoSum](Data%20Structures/Array/TwoSum) |
 | [X] | 217 | Contains Duplicate | [ContainsDuplicate](Data%20Structures/Array/ContainsDuplicate) |
-| [ ] | 238 | Product of Array Except Self | [ProductOfArrayExceptSelf](Data%20Structures/Array/ProductOfArrayExceptSelf) |
+| [X] | 238 | Product of Array Except Self | [ProductOfArrayExceptSelf](Data%20Structures/Array/ProductOfArrayExceptSelf) |
 | [ ] | 128 | Longest Consecutive Sequence | [LongestConsecutiveSequence](Data%20Structures/Array/LongestConsecutiveSequence) |
 | [X ] | 169 | Majority Element — *follow-up TODO: O(1) space (Boyer–Moore voting)* | [MajorityElement](Data%20Structures/Array/MajorityElement) |
 | [X ] | 88 | Merge Sorted Array — *follow-up TODO: O(m+n) two pointers from the back; revisit with Two Pointers section* | [MergeSortedArray](Data%20Structures/Array/MergeSortedArray) |

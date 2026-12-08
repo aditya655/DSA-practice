@@ -27,4 +27,19 @@ from typing import List, Optional
 
 class Solution:
     def productExceptSelf(self, nums: List[int]) -> List[int]:
-        pass
+        n = len(nums)
+        answer = [0] * n
+
+        # Pass 1: answer[i] = product of everything before i
+        running = 1
+        for i in range(n):
+            answer[i] = running
+            running *= nums[i]
+
+        # Pass 2: multiply in the product of everything after i
+        running = 1
+        for i in reversed(range(n)):
+            answer[i] *= running   # *= not = : keep the left product already there
+            running *= nums[i]
+        return answer
+        

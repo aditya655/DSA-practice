@@ -30,6 +30,23 @@ import java.util.*;
 
 class Solution {
     public int[] productExceptSelf(int[] nums) {
-        return new int[0]; // TODO
-    }
+        int n = nums.length;
+        int[] answer = new int[n];
+
+        // Pass 1: answer[i] = product of everything before i
+        int running = 1;
+        for (int i = 0; i < n; i++) {
+            answer[i] = running;
+            running *= nums[i];
+        }
+
+        // Pass 2: multiply in the product of everything after i
+        running = 1;
+        for (int i = n - 1; i >= 0; i--) {
+            answer[i] *= running;   // *= not = : keep the left product already there
+            running *= nums[i];
+        }
+
+    return answer;
+}
 }
