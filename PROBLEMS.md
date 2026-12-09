@@ -25,7 +25,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 13 | Roman to Integer | [RomanToInteger](Data%20Structures/String/RomanToInteger) |
 | [ ] | 14 | Longest Common Prefix | [LongestCommonPrefix](Data%20Structures/String/LongestCommonPrefix) |
 | [ ] | 5 | Longest Palindromic Substring | [LongestPalindromicSubstring](Data%20Structures/String/LongestPalindromicSubstring) |
-| [ ] | 271 | Encode and Decode Strings | [EncodeAndDecodeStrings](Data%20Structures/String/EncodeAndDecodeStrings) |
+| [X ] | 271 | Encode and Decode Strings | [EncodeAndDecodeStrings](Data%20Structures/String/EncodeAndDecodeStrings) |
 | [ ] | 68 | Text Justification | [TextJustification](Data%20Structures/String/TextJustification) |
 | [ ] | 953 | Verifying an Alien Dictionary | [VerifyingAnAlienDictionary](Data%20Structures/String/VerifyingAnAlienDictionary) |
 

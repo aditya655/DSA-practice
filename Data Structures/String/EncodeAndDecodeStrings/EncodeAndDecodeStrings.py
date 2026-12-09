@@ -9,7 +9,7 @@ Implement two methods:
 - decode(s): takes the encoded string and returns the original list of strings, exactly as it was.
 
 The strings can contain any of the 256 ASCII characters, so you can't rely on picking a "safe" separator character that never shows up.
-Don't use built-in serialization (like eval or a JSON library); write the scheme yourself.
+Don't use built-in serialization (like eval or a JSON library) write the scheme yourself.
 
 Examples
 
@@ -35,7 +35,19 @@ class Codec:
         pass
 
     def encode(self, strs: List[str]) -> str:
-        pass
+        s = ""
+        for str in strs:
+           s.append(str.length()).append('#').append(str)
+        return s
 
     def decode(self, s: str) -> List[str]:
-        pass
+        strs = []
+        i = 0
+        while i < len(s):
+            hash = s.index('#',i)
+            length = int(s[i:hash])
+            start = hash + 1
+            end = start + length
+            strs.append(s[start:end])
+            i = end
+        return strs

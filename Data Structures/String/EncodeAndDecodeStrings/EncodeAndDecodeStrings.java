@@ -35,14 +35,30 @@ import java.util.*;
 
 class Codec {
     public Codec() {
-        // TODO
+        
     }
 
     public String encode(List<String> strs) {
-        return ""; // TODO
+        StringBuilder s = new StringBuilder();
+        for(String str:strs){
+           s.append(str.length()).append('#').append(str);
+        }
+        return s.toString();
     }
 
+    // 5#Hello5#World
     public List<String> decode(String s) {
-        return new ArrayList<>(); // TODO
+        List<String> strs = new ArrayList<>();
+        int i = 0;
+        while( i < s.length()){
+            int hash = s.indexOf('#',i);
+            int length = Integer.parseInt(s.substring(i,hash));
+            int start = hash + 1;
+            int end = start + length;
+            strs.add(s.substring(start,end));
+            i = end;
+        }
+        
+        return strs;
     }
 }
