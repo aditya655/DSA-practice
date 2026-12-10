@@ -25,4 +25,15 @@ from typing import List, Optional
 
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        pass
+        max_length = 0
+        l,r  = 0,1
+        check_dup = set()
+        while r <= len(s):
+            c = s[r-1]
+            while c in check_dup:
+                check_dup.remove(s[l])
+                l += 1
+            check_dup.add(c)
+            max_length = max(max_length, r-l)
+            r += 1
+        return max_length

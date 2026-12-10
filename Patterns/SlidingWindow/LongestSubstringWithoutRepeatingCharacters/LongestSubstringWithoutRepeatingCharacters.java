@@ -28,6 +28,20 @@ import java.util.*;
 
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-        return 0; // TODO
+        int maxLength = 0;
+        int l = 0, r = 1;
+        Set<Character> checkDup = new HashSet<>();
+        while(r <= s.length()){
+            char c = s.charAt(r-1);
+            while(checkDup.contains(c)){
+                checkDup.remove(s.charAt(l));
+                l++;
+            } 
+            checkDup.add(c);
+            maxLength = Math.max(maxLength, r-l);
+            r++;
+
+        }
+        return maxLength; 
     }
 }
