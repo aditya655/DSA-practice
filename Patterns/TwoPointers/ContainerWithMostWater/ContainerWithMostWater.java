@@ -30,6 +30,14 @@ import java.util.*;
 
 class Solution {
     public int maxArea(int[] height) {
-        return 0; // TODO
+        int l = 0, r = height.length-1;
+        int maxArea = 0;
+        while(l < r){
+            int area = (r - l) * Integer.min(height[l],height[r]);
+            maxArea = Integer.max(area,maxArea);
+            if(height[l] < height[r])  l++;
+            else r--;
+        }
+        return maxArea; 
     }
 }
