@@ -30,6 +30,24 @@ import java.util.*;
 
 class Solution {
     public int characterReplacement(String s, int k) {
-        return 0; // TODO
+        Map<Character, Integer> letters = new HashMap<>();
+        int maxLength = 0;
+
+        for (int i = 0; i < s.length(); i++)
+            letters.put(s.charAt(i), letters.getOrDefault(s.charAt(i), 0) + 1);
+        for (char target : letters.keySet()) {
+            int l = 0, r = 1, replaced = 0;
+            while (r <= s.length()) {
+                if(s.charAt(r-1) != target) replaced++;
+                while(replaced > k){
+                    if(s.charAt(l) != target) replaced--;
+                    l++;
+                }
+                maxLength = Math.max(maxLength, r-l);
+                r++;
+            }
+           
+        }
+        return maxLength;
     }
 }

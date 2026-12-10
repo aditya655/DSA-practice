@@ -27,4 +27,18 @@ from typing import List, Optional
 
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        pass
+        letters = {}
+        maxLength = 0
+
+        for i in range(len(s)):
+            letters[s[i]] = letters.get(s[i],0) + 1
+        for target in set(s):
+            l,r,replaced = 0,1,0
+            while r <= len(s):
+                if s[r-1] != target: replaced += 1
+                while replaced > k:
+                    if s[l] != target: replaced -= 1
+                    l += 1
+                maxLength = max(maxLength, r-l)
+                r += 1
+        return maxLength
