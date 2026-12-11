@@ -27,6 +27,30 @@ import java.util.*;
 
 class Solution {
     public boolean checkInclusion(String s1, String s2) {
-        return false; // TODO
+
+        if(s1.length() > s2.length()) return false;
+
+        int[] s1Count = new int[26];
+        int[] s2Count = new int[26];
+        int window = s1.length();
+
+        for(int i = 0; i < s1.length(); i++){
+            s1Count[s1.charAt(i) - 'a']++;
+        }
+
+        for(int i = 0; i < window; i++){
+             s2Count[s2.charAt(i) - 'a']++;
+        }
+
+        for(int i = 0; i < s2.length()-window+1; i++){
+            if(Arrays.equals(s1Count,s2Count)) return true;
+            
+            if(i + window < s2.length()){
+                s2Count[s2.charAt(i)-'a']--;
+                s2Count[s2.charAt(i+window)-'a']++;
+            }
+          
+        }
+        return false; 
     }
 }
