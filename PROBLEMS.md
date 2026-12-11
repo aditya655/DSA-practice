@@ -52,7 +52,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 |---|---|---|---|
 | [X] | 20 | Valid Parentheses | [ValidParentheses](Data%20Structures/Stack/ValidParentheses) |
 | [X] | 155 | Min Stack | [MinStack](Data%20Structures/Stack/MinStack) |
-| [ ] | 150 | Evaluate Reverse Polish Notation | [EvaluateReversePolishNotation](Data%20Structures/Stack/EvaluateReversePolishNotation) |
+| [X] | 150 | Evaluate Reverse Polish Notation | [EvaluateReversePolishNotation](Data%20Structures/Stack/EvaluateReversePolishNotation) |
 | [ ] | 739 | Daily Temperatures | [DailyTemperatures](Data%20Structures/Stack/DailyTemperatures) |
 | [ ] | 853 | Car Fleet | [CarFleet](Data%20Structures/Stack/CarFleet) |
 | [ ] | 1249 | Minimum Remove to Make Valid Parentheses | [MinimumRemoveToMakeValidParentheses](Data%20Structures/Stack/MinimumRemoveToMakeValidParentheses) |
