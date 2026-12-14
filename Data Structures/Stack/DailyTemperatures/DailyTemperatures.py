@@ -25,4 +25,12 @@ from typing import List, Optional
 
 class Solution:
     def dailyTemperatures(self, temperatures: List[int]) -> List[int]:
-        pass
+        index = []
+        warmerDays = [0] * len(temperatures)
+        for i in range(len(temperatures)):
+            while index and temperatures[i] > temperatures[index[-1]]:
+                j = index.pop()
+                warmerDays[j] = i - j
+            
+            index.append(i)
+        return warmerDays

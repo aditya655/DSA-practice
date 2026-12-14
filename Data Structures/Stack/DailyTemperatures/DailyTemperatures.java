@@ -28,6 +28,16 @@ import java.util.*;
 
 class Solution {
     public int[] dailyTemperatures(int[] temperatures) {
-        return new int[0]; // TODO
-    }
+        Stack<Integer> index = new Stack<>();
+        int[] warmerDays = new int[temperatures.length];
+        for(int i = 0; i < temperatures.length; i++){
+            while(!index.isEmpty() && temperatures[i] > temperatures[index.peek()]){
+                int j = index.pop();
+                warmerDays[j] = i - j;
+            }
+            index.push(i);
+           
+        }
+    return warmerDays;
+ }
 }
