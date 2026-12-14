@@ -54,7 +54,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 155 | Min Stack | [MinStack](Data%20Structures/Stack/MinStack) |
 | [X] | 150 | Evaluate Reverse Polish Notation | [EvaluateReversePolishNotation](Data%20Structures/Stack/EvaluateReversePolishNotation) |
 | [X] | 739 | Daily Temperatures | [DailyTemperatures](Data%20Structures/Stack/DailyTemperatures) |
-| [ ] | 853 | Car Fleet | [CarFleet](Data%20Structures/Stack/CarFleet) |
+| [X] | 853 | Car Fleet | [CarFleet](Data%20Structures/Stack/CarFleet) |
 | [ ] | 1249 | Minimum Remove to Make Valid Parentheses | [MinimumRemoveToMakeValidParentheses](Data%20Structures/Stack/MinimumRemoveToMakeValidParentheses) |
 | [ ] | 716 | Max Stack | [MaxStack](Data%20Structures/Stack/MaxStack) |
 | [ ] | 84 | Largest Rectangle in Histogram | [LargestRectangleInHistogram](Data%20Structures/Stack/LargestRectangleInHistogram) |

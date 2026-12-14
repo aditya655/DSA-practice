@@ -38,4 +38,10 @@ from typing import List, Optional
 
 class Solution:
     def carFleet(self, target: int, position: List[int], speed: List[int]) -> int:
-        pass
+        cars = sorted(zip(position, speed), reverse=True)  # closest to target first
+        fleet_times = []
+        for pos, spd in cars:
+            time = (target - pos) / spd
+            if not fleet_times or fleet_times[-1] < time:
+                fleet_times.append(time)
+        return len(fleet_times)
