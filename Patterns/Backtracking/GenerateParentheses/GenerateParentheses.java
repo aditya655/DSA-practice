@@ -24,6 +24,21 @@ import java.util.*;
 
 class Solution {
     public List<String> generateParenthesis(int n) {
-        return new ArrayList<>(); // TODO
+        List<String> output = new ArrayList<>();
+        backtrack("",0,0,n,output);
+        return output; 
     }
+
+    public void backtrack(String current, int open, int close, int n, List<String> output){
+        if(close == n){
+            output.add(current);
+            return;
+        }
+
+        if(open < n) backtrack(current + "(", open + 1, close, n, output);
+
+        if(close < open) backtrack(current + ")", open, close + 1, n, output);
+    }
+
+
 }

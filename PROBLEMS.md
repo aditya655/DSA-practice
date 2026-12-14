@@ -257,7 +257,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [ ] | 46 | Permutations | [Permutations](Patterns/Backtracking/Permutations) |
 | [ ] | 39 | Combination Sum | [CombinationSum](Patterns/Backtracking/CombinationSum) |
 | [ ] | 40 | Combination Sum II | [CombinationSumII](Patterns/Backtracking/CombinationSumII) |
-| [ ] | 22 | Generate Parentheses | [GenerateParentheses](Patterns/Backtracking/GenerateParentheses) |
+| [X] | 22 | Generate Parentheses | [GenerateParentheses](Patterns/Backtracking/GenerateParentheses) |
 | [ ] | 79 | Word Search | [WordSearch](Patterns/Backtracking/WordSearch) |
 | [ ] | 131 | Palindrome Partitioning | [PalindromePartitioning](Patterns/Backtracking/PalindromePartitioning) |
 | [ ] | 51 | N-Queens | [NQueens](Patterns/Backtracking/NQueens) |
