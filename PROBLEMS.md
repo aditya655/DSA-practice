@@ -185,7 +185,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 
 | Done | # | Problem | Folder |
 |---|---|---|---|
-| [ ] | 704 | Binary Search | [BinarySearch](Patterns/SortingAndSearching/BinarySearch) |
+| [X] | 704 | Binary Search | [BinarySearch](Patterns/SortingAndSearching/BinarySearch) |
 | [ ] | 74 | Search a 2D Matrix | [SearchA2DMatrix](Patterns/SortingAndSearching/SearchA2DMatrix) |
 | [ ] | 34 | Find First and Last Position of Element in Sorted Array | [FindFirstAndLastPositionOfElementInSortedArray](Patterns/SortingAndSearching/FindFirstAndLastPositionOfElementInSortedArray) |
 | [ ] | 875 | Koko Eating Bananas | [KokoEatingBananas](Patterns/SortingAndSearching/KokoEatingBananas) |

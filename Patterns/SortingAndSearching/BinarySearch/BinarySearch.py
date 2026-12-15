@@ -2,7 +2,7 @@
 LeetCode 704 - Binary Search
 Category: SortingAndSearching
 
-Given an array of integers nums sorted in ascending order and an integer target, search for target in nums. If it exists, return its index; otherwise return -1.
+Given an array of integers nums sorted in ascending order and an integer target, search for target in nums. If it exists, return its index otherwise return -1.
 
 Your algorithm must run in O(log n) time.
 
@@ -26,4 +26,11 @@ from typing import List, Optional
 
 class Solution:
     def search(self, nums: List[int], target: int) -> int:
-        pass
+       l,r = 0,len(nums)-1
+    
+       while l <= r:
+            mid = l + (r-l) // 2
+            if nums[mid] == target: return mid
+            elif nums[mid] > target: r = mid - 1
+            else: l = mid + 1
+       return -1
