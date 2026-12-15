@@ -188,7 +188,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 704 | Binary Search | [BinarySearch](Patterns/SortingAndSearching/BinarySearch) |
 | [X] | 74 | Search a 2D Matrix | [SearchA2DMatrix](Patterns/SortingAndSearching/SearchA2DMatrix) |
 | [ ] | 34 | Find First and Last Position of Element in Sorted Array | [FindFirstAndLastPositionOfElementInSortedArray](Patterns/SortingAndSearching/FindFirstAndLastPositionOfElementInSortedArray) |
-| [ ] | 875 | Koko Eating Bananas | [KokoEatingBananas](Patterns/SortingAndSearching/KokoEatingBananas) |
+| [X ] | 875 | Koko Eating Bananas | [KokoEatingBananas](Patterns/SortingAndSearching/KokoEatingBananas) |
 | [ ] | 153 | Find Minimum in Rotated Sorted Array | [FindMinimumInRotatedSortedArray](Patterns/SortingAndSearching/FindMinimumInRotatedSortedArray) |
 | [ ] | 33 | Search in Rotated Sorted Array | [SearchInRotatedSortedArray](Patterns/SortingAndSearching/SearchInRotatedSortedArray) |
 | [ ] | 981 | Time Based Key-Value Store | [TimeBasedKeyValueStore](Patterns/SortingAndSearching/TimeBasedKeyValueStore) |

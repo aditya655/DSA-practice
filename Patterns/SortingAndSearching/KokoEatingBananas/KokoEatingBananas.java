@@ -35,6 +35,23 @@ import java.util.*;
 
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        return 0; // TODO
+        int max = 0;
+        for (int num : piles) {
+            max = Math.max(max, num);
+        }
+        int minSpeed = 1, maxSpeed = max;
+        while (minSpeed <= maxSpeed) {
+            int mid = minSpeed + (maxSpeed - minSpeed) / 2;
+            long hours = 0;                       // reset for each candidate speed
+            for (int pile : piles) {
+                hours += (pile + mid - 1) / mid;  // ceil(pile / mid)
+            }
+            if (hours <= h) {
+                maxSpeed = mid - 1;               // mid works, so try slower
+            } else {
+                minSpeed = mid + 1;               // too slow, so go faster
+            }
+        }
+        return minSpeed;
     }
 }
