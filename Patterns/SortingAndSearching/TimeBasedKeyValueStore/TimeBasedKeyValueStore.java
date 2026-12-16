@@ -38,15 +38,34 @@ package SortingAndSearching.TimeBasedKeyValueStore;
 import java.util.*;
 
 class TimeMap {
+    private HashMap<String, List<Map.Entry<Integer,String>>> tMap = new HashMap<>();
     public TimeMap() {
         // TODO
     }
 
-    public void set(String key, String value, int timestamp) {
-        // TODO
+    public void set(String key, String value, int timestamp)   {
+        tMap.computeIfAbsent(key, k-> new ArrayList<>()).add(Map.entry(timestamp,value));
     }
 
     public String get(String key, int timestamp) {
-        return ""; // TODO
+       List<Map.Entry<Integer,String>> list =  tMap.get(key);
+       if(list == null) return "";
+
+       int l = 0, r = list.size() - 1;
+       String res = "";
+       
+       while(l <= r){
+        int mid = l + (r-l) / 2;
+        Map.Entry<Integer,String> entry = list.get(mid);
+        if(entry.getKey() <= timestamp){
+            res = entry.getValue();
+            l = mid + 1;
+        } else{
+            r = mid - 1;
+        }
+
+       }
+       return res;
     }
+    
 }
