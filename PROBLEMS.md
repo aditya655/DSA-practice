@@ -190,7 +190,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [ ] | 34 | Find First and Last Position of Element in Sorted Array | [FindFirstAndLastPositionOfElementInSortedArray](Patterns/SortingAndSearching/FindFirstAndLastPositionOfElementInSortedArray) |
 | [X ] | 875 | Koko Eating Bananas | [KokoEatingBananas](Patterns/SortingAndSearching/KokoEatingBananas) |
 | [X] | 153 | Find Minimum in Rotated Sorted Array | [FindMinimumInRotatedSortedArray](Patterns/SortingAndSearching/FindMinimumInRotatedSortedArray) |
-| [ ] | 33 | Search in Rotated Sorted Array | [SearchInRotatedSortedArray](Patterns/SortingAndSearching/SearchInRotatedSortedArray) |
+| [X] | 33 | Search in Rotated Sorted Array | [SearchInRotatedSortedArray](Patterns/SortingAndSearching/SearchInRotatedSortedArray) |
 | [ ] | 981 | Time Based Key-Value Store | [TimeBasedKeyValueStore](Patterns/SortingAndSearching/TimeBasedKeyValueStore) |
 | [ ] | 179 | Largest Number | [LargestNumber](Patterns/SortingAndSearching/LargestNumber) |
 | [ ] | 4 | Median of Two Sorted Arrays | [MedianOfTwoSortedArrays](Patterns/SortingAndSearching/MedianOfTwoSortedArrays) |
