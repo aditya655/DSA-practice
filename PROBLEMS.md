@@ -35,7 +35,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 |---|---|---|---|
 | [X] | 206 | Reverse Linked List | [ReverseLinkedList](Data%20Structures/LinkedList/ReverseLinkedList) |
 | [X] | 21 | Merge Two Sorted Lists | [MergeTwoSortedLists](Data%20Structures/LinkedList/MergeTwoSortedLists) |
-| [ ] | 141 | Linked List Cycle | [LinkedListCycle](Data%20Structures/LinkedList/LinkedListCycle) |
+| [X] | 141 | Linked List Cycle | [LinkedListCycle](Data%20Structures/LinkedList/LinkedListCycle) |
 | [ ] | 876 | Middle of the Linked List | [MiddleOfTheLinkedList](Data%20Structures/LinkedList/MiddleOfTheLinkedList) |
 | [ ] | 234 | Palindrome Linked List | [PalindromeLinkedList](Data%20Structures/LinkedList/PalindromeLinkedList) |
 | [ ] | 143 | Reorder List | [ReorderList](Data%20Structures/LinkedList/ReorderList) |

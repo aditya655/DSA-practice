@@ -33,7 +33,17 @@ import java.util.*;
 import Common.ListNode;
 
 class Solution {
+    // head = [3, 2, 0, -4], pos = 1
     public boolean hasCycle(ListNode head) {
+        if(head == null) return false;
+
+        ListNode curr = head;
+        ListNode fast = head.next;
+        while(fast != null && fast.next != null){
+            if(fast == curr) return true;
+            curr = curr.next;
+            fast = fast.next.next;
+        }
         return false; // TODO
     }
 }

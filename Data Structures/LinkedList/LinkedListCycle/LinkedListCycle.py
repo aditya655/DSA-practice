@@ -4,7 +4,7 @@ Category: LinkedList
 
 Given the head of a linked list, return true if the list contains a cycle: some node can be reached again by repeatedly following next pointers. Otherwise return false.
 
-(In the examples, pos is the index of the node the tail links back to, or -1 for no cycle. pos is only used to build the test input; it is NOT passed to your function.)
+(In the examples, pos is the index of the node the tail links back to, or -1 for no cycle. pos is only used to build the test input it is NOT passed to your function.)
 
 Examples
 
@@ -28,12 +28,20 @@ Follow-up: can you solve it using O(1) memory?
 from typing import List, Optional
 
 # Definition for ListNode (provided by LeetCode):
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
+class ListNode:
+     def __init__(self, val=0, next=None):
+         self.val = val
+         self.next = next
 
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        pass
+        if head is None: return False
+
+        curr = head
+        fast = head.next
+        while fast and fast.next:
+            if fast is curr: return True
+            curr = curr.next
+            fast = fast.next.next
+        return False 
