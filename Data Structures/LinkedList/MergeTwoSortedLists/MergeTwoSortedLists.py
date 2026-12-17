@@ -32,4 +32,29 @@ from typing import List, Optional
 
 class Solution:
     def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
-        pass
+         curr1, curr2 = list1, list2
+         merged_list = None
+         tail = None
+
+         while curr1 or curr2:
+           pick = None
+           if curr1 is None: 
+                pick = curr2
+                curr2 = curr2.next
+           elif curr2 is None:
+                pick = curr1
+                curr1 = curr1.next
+           else:
+                if curr1.val <= curr2.val:
+                    pick = curr1
+                    curr1 = curr1.next
+                else:
+                    pick = curr2
+                    curr2 = curr2.next
+           if merged_list is None:
+                merged_list = pick
+                tail = pick
+           else:
+                tail.next = pick
+                tail = pick
+         return merged_list 
