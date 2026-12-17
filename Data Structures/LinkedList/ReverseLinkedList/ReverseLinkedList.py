@@ -25,12 +25,19 @@ Follow-up: can you do it both iteratively and recursively?
 from typing import List, Optional
 
 # Definition for ListNode (provided by LeetCode):
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
+class ListNode:
+     def __init__(self, val=0, next=None):
+         self.val = val
+         self.next = next
 
 
 class Solution:
     def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        pass
+        curr = head
+        prev = None
+        while curr:
+           temp = curr.next
+           curr.next = prev
+           prev = curr
+           curr = temp
+        return prev 
