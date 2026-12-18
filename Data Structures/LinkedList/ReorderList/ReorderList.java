@@ -30,6 +30,36 @@ import Common.ListNode;
 
 class Solution {
     public void reorderList(ListNode head) {
-        // TODO
+        if(head.next == null || head.next.next == null) return;
+
+        ListNode slow = head, fast = head;
+        while (fast.next != null & fast.next.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        ListNode second = slow.next;
+        slow.next = null;
+
+        ListNode prev = null;
+        while (second != null) {
+            ListNode next = second.next;
+            second.next = prev;
+            prev = second;
+            second = next;
+        }
+        second = prev;
+
+        ListNode first = head;
+        while(second != null){
+            ListNode firstNext = first.next;
+            ListNode secondNext = second.next;
+
+            first.next = second;
+            second.next = firstNext;
+
+            first = firstNext;
+            second = secondNext;
+        }
     }
 }
