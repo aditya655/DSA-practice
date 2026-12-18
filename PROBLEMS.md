@@ -41,7 +41,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 143 | Reorder List | [ReorderList](Data%20Structures/LinkedList/ReorderList) |
 | [X] | 19 | Remove Nth Node From End of List | [RemoveNthNodeFromEndOfList](Data%20Structures/LinkedList/RemoveNthNodeFromEndOfList) |
 | [ ] | 2 | Add Two Numbers | [AddTwoNumbers](Data%20Structures/LinkedList/AddTwoNumbers) |
-| [ ] | 138 | Copy List with Random Pointer | [CopyListWithRandomPointer](Data%20Structures/LinkedList/CopyListWithRandomPointer) |
+| [X ] | 138 | Copy List with Random Pointer | [CopyListWithRandomPointer](Data%20Structures/LinkedList/CopyListWithRandomPointer) |
 | [ ] | 148 | Sort List | [SortList](Data%20Structures/LinkedList/SortList) |
 | [ ] | 23 | Merge K Sorted Lists | [MergeKSortedLists](Data%20Structures/LinkedList/MergeKSortedLists) |
 | [ ] | 25 | Reverse Nodes in k-Group | [ReverseNodesInKGroup](Data%20Structures/LinkedList/ReverseNodesInKGroup) |
