@@ -13,7 +13,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X ] | 169 | Majority Element — *follow-up TODO: O(1) space (Boyer–Moore voting)* | [MajorityElement](Data%20Structures/Array/MajorityElement) |
 | [X ] | 88 | Merge Sorted Array — *follow-up TODO: O(m+n) two pointers from the back; revisit with Two Pointers section* | [MergeSortedArray](Data%20Structures/Array/MergeSortedArray) |
 | [ ] | 41 | First Missing Positive | [FirstMissingPositive](Data%20Structures/Array/FirstMissingPositive) |
-| [ ] | 287 | Find the Duplicate Number | [FindTheDuplicateNumber](Data%20Structures/Array/FindTheDuplicateNumber) |
+| [X] | 287 | Find the Duplicate Number | [FindTheDuplicateNumber](Data%20Structures/Array/FindTheDuplicateNumber) |
 | [ ] | 31 | Next Permutation | [NextPermutation](Data%20Structures/Array/NextPermutation) |
 
 ## Data Structures / String
