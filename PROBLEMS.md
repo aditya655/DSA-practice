@@ -157,7 +157,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [ ] | 359 | Logger Rate Limiter | [LoggerRateLimiter](Data%20Structures/Design/LoggerRateLimiter) |
 | [ ] | 348 | Design Tic-Tac-Toe | [DesignTicTacToe](Data%20Structures/Design/DesignTicTacToe) |
 | [ ] | 380 | Insert Delete GetRandom O(1) | [InsertDeleteGetRandomO1](Data%20Structures/Design/InsertDeleteGetRandomO1) |
-| [ ] | 146 | LRU Cache | [LRUCache](Data%20Structures/Design/LRUCache) |
+| [X] | 146 | LRU Cache | [LRUCache](Data%20Structures/Design/LRUCache) |
 | [ ] | 355 | Design Twitter | [DesignTwitter](Data%20Structures/Design/DesignTwitter) |
 
 ## Patterns / SlidingWindow

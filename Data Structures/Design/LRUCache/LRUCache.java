@@ -43,15 +43,80 @@ package Design.LRUCache;
 import java.util.*;
 
 class LRUCache {
+    private static class Node{
+        int key;
+        int val;
+        Node prev;
+        Node next;
+
+        Node(int key, int val){
+            this.key = key;
+            this.val = val;
+        }
+
+    }
+
+    private int capacity;
+    private Map<Integer,Node> cache;
+    private Node head = new Node(0,0);
+    private Node tail = new Node(0,0);
+
     public LRUCache(int capacity) {
-        // TODO
+        this.capacity = capacity;
+        cache = new HashMap<>(capacity);
+        head.next = tail;
+        tail.prev = head;
     }
 
     public int get(int key) {
-        return 0; // TODO
+        if(!cache.containsKey(key)) return -1;
+        Node node = cache.get(key);
+        markRecent(node);
+        return node.val;
+        
     }
 
     public void put(int key, int value) {
-        // TODO
+        if(cache.containsKey(key)){
+            Node node = cache.get(key);
+            node.val = value;
+            markRecent(node);
+            return;
+        }
+    
+        if(cache.size() == capacity){
+            Node lru = head.next;
+            remove(lru);
+            cache.remove(lru.key);
+
+        }
+        
+        Node node = new Node(key,value);
+        cache.put(key,node);
+        addToEnd(node);
+    }
+
+    private void markRecent(Node n){
+        remove(n);
+        addToEnd(n);
+
+    }
+
+    private void remove(Node n){
+        Node prev = n.prev;
+        Node newPoint = n.next;
+        prev.next = newPoint;
+        newPoint.prev = prev;
+      
+    }
+
+    private void addToEnd(Node n)  {
+        Node last = tail.prev;
+        last.next = n;
+        n.next = tail;
+        tail.prev = n;
+        tail.next = null;
+        n.prev = last;
+
     }
 }
