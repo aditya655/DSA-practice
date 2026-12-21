@@ -26,12 +26,32 @@ The lists represent numbers without leading zeros.
 from typing import List, Optional
 
 # Definition for ListNode (provided by LeetCode):
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
+class ListNode:
+     def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
 
 
 class Solution:
     def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -> Optional[ListNode]:
-        pass
+        result = ListNode(0)
+        curr = result
+        carry = 0
+
+        while l1 or l2 or carry != 0:
+             val1 = l1.val if l1 is not None else 0
+             val2 = l2.val if l2 is not None else 0
+             sum = val1+val2+carry
+             digit = 0
+             if sum >= 10:
+                digit = sum - 10
+                carry = 1
+            
+             else:
+                carry = 0
+                digit = sum
+             curr.next = ListNode(digit)
+             l1 = l1.next if l1 is not None else None
+             l2 = l2.next if l2 is not  None else None
+             curr = curr.next
+        return result.next 

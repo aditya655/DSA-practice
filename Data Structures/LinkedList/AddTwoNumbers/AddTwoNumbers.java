@@ -32,6 +32,30 @@ import Common.ListNode;
 
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        return null; // TODO
+        ListNode result = new ListNode(0);
+        ListNode curr = result;
+        int carry = 0;
+
+        while(l1 != null || l2 != null || carry != 0 ){
+            int val1 = l1 != null ? l1.val:0;
+            int val2 = l2 != null ? l2.val:0;
+            int sum = val1+val2+carry;
+            int digit = 0;
+            if(sum >= 10){
+                digit = sum - 10;
+                carry = 1;
+            }
+            else{
+                carry = 0;
+                digit = sum;
+            }
+
+            curr.next = new ListNode(digit);
+            l1 = l1 != null ? l1.next :null;
+            l2 = l2 != null ? l2.next :null;
+            curr = curr.next;
+
+        }
+        return result.next; 
     }
 }
