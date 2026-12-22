@@ -28,6 +28,8 @@ import Common.TreeNode;
 
 class Solution {
     public int maxDepth(TreeNode root) {
-        return 0; // TODO
+        if(root == null) return 0; 
+
+        return Math.max( maxDepth(root.left),maxDepth(root.right)) + 1;
     }
 }
