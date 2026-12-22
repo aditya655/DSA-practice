@@ -12,6 +12,14 @@ Examples
 Input:  root = [3, 9, 20, null, null, 15, 7]
 Output: true
 
+                         3
+                        / \
+                       9        20
+                      / \      /
+                    null null  15
+                               / 
+                               7
+
 Input:  root = [1, 2, 2, 3, 3, null, null, 4, 4]
 Output: false
 
@@ -30,7 +38,23 @@ import java.util.*;
 import Common.TreeNode;
 
 class Solution {
+
     public boolean isBalanced(TreeNode root) {
-        return false; // TODO
+        if(root == null) return true;
+      
+        int left = height(root.left);
+        int right = height(root.right);
+        int diff = Math.abs(left-right);
+
+
+        return diff <= 1 && isBalanced(root.left) && isBalanced(root.right);
+        
+    }
+
+    public int height(TreeNode node){
+        if (node == null) return 0;
+
+        return Math.max(height(node.left),height(node.right))+1;
+
     }
 }
