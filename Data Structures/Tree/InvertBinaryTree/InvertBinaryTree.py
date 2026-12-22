@@ -32,15 +32,15 @@ from typing import List, Optional
 
 class Solution:
     def invertTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:
-       if root is None:  return None;
+       if root is None:  return None
 
-       left = root.left;
-       right = root.right;
+       left = root.left
+       right = root.right
 
-       root.left = right;
-       root.right = left;
+       root.left = right
+       root.right = left
 
-       self.invertTree(root.left);
-       self.invertTree(root.right);
+       self.invertTree(root.left)
+       self.invertTree(root.right)
 
-       return root; 
+       return root 
