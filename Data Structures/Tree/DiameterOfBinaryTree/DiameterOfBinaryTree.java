@@ -25,7 +25,22 @@ import java.util.*;
 import Common.TreeNode;
 
 class Solution {
+    private int best;
+
     public int diameterOfBinaryTree(TreeNode root) {
-        return 0; // TODO
+      best = 0;
+      depth(root);
+      return best;
+    
+    }
+
+    public int depth(TreeNode node){
+        if(node == null) return 0;
+
+        int left = depth(node.left);
+        int right = depth(node.right);
+
+        best = Math.max(best, left+right);
+        return Math.max(left,right) + 1;
     }
 }
