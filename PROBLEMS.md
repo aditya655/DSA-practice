@@ -86,7 +86,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 
 | Done | # | Problem | Folder |
 |---|---|---|---|
-| [ ] | 226 | Invert Binary Tree | [InvertBinaryTree](Data%20Structures/Tree/InvertBinaryTree) |
+| [X] | 226 | Invert Binary Tree | [InvertBinaryTree](Data%20Structures/Tree/InvertBinaryTree) |
 | [ ] | 104 | Maximum Depth of Binary Tree | [MaximumDepthOfBinaryTree](Data%20Structures/Tree/MaximumDepthOfBinaryTree) |
 | [ ] | 100 | Same Tree | [SameTree](Data%20Structures/Tree/SameTree) |
 | [ ] | 101 | Symmetric Tree | [SymmetricTree](Data%20Structures/Tree/SymmetricTree) |
