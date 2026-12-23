@@ -28,13 +28,17 @@ p and q both exist in the BST.
 from typing import List, Optional
 
 # Definition for TreeNode (provided by LeetCode):
-# class TreeNode:
-#     def __init__(self, val=0, left=None, right=None):
-#         self.val = val
-#         self.left = left
-#         self.right = right
+class TreeNode:
+     def __init__(self, val=0, left=None, right=None):
+         self.val = val
+         self.left = left
+         self.right = right
 
 
 class Solution:
     def lowestCommonAncestor(self, root: Optional[TreeNode], p: Optional[TreeNode], q: Optional[TreeNode]) -> Optional[TreeNode]:
-        pass
+        if p.val < root.val and q.val < root.val: return self.lowestCommonAncestor(root.left, p, q)
+
+        if p.val > root.val and q.val > root.val: return self.lowestCommonAncestor(root.right, p, q)
+
+        return root
