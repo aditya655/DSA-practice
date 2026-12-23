@@ -9,7 +9,7 @@ Examples
 Input:  p = [1, 2, 3], q = [1, 2, 3]
 Output: true
 
-Input:  p = [1, 2], q = [1, null, 2]
+Input:  p = [1, 2], q = [1, is None, 2]
 Output: false
 
 Input:  p = [1, 2, 1], q = [1, 1, 2]
@@ -23,13 +23,19 @@ Constraints
 from typing import List, Optional
 
 # Definition for TreeNode (provided by LeetCode):
-# class TreeNode:
-#     def __init__(self, val=0, left=None, right=None):
-#         self.val = val
-#         self.left = left
-#         self.right = right
+class TreeNode:
+     def __init__(self, val=0, left=None, right=None):
+         self.val = val
+         self.left = left
+         self.right = right
 
 
 class Solution:
     def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:
-        pass
+        if q  is None and p  is None: return True
+
+        if p  is None or q  is None: return False
+
+        if p.val != q.val:  return False 
+        
+        return self.isSameTree(p.left,q.left) and self.isSameTree(p.right,q.right)

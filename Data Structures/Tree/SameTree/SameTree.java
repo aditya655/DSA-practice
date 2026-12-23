@@ -29,6 +29,16 @@ import Common.TreeNode;
 
 class Solution {
     public boolean isSameTree(TreeNode p, TreeNode q) {
-        return false; // TODO
+
+        if(q == null && p == null) return true;
+
+        if(p == null || q == null) return false;
+
+        if(p.val != q.val) return false; 
+        
+        return isSameTree(p.left,q.left) && isSameTree(p.right,q.right);
+
+       
+
     }
 }
