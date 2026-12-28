@@ -29,6 +29,25 @@ import Common.TreeNode;
 
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        return new ArrayList<>(); // TODO
+        List<List<Integer>> result = new ArrayList<>();
+
+        if(root == null) return new ArrayList<>();
+
+        traversal(root,0,result);
+
+        return result;
+    }
+
+    public void traversal(TreeNode node, int level, List<List<Integer>> result){
+
+        if(node == null) return;
+
+        if(level == result.size()) result.add(new ArrayList<>());
+        result.get(level).add(node.val);
+
+        traversal(node.left,level+1,result);
+        traversal(node.right, level+1, result);
+
+
     }
 }

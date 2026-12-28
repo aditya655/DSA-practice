@@ -94,7 +94,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 110 | Balanced Binary Tree | [BalancedBinaryTree](Data%20Structures/Tree/BalancedBinaryTree) |
 | [X] | 572 | Subtree of Another Tree | [SubtreeOfAnotherTree](Data%20Structures/Tree/SubtreeOfAnotherTree) |
 | [X] | 235 | Lowest Common Ancestor of a Binary Search Tree | [LowestCommonAncestorOfABinarySearchTree](Data%20Structures/Tree/LowestCommonAncestorOfABinarySearchTree) |
-| [ ] | 102 | Binary Tree Level Order Traversal | [BinaryTreeLevelOrderTraversal](Data%20Structures/Tree/BinaryTreeLevelOrderTraversal) |
+| [X] | 102 | Binary Tree Level Order Traversal | [BinaryTreeLevelOrderTraversal](Data%20Structures/Tree/BinaryTreeLevelOrderTraversal) |
 | [ ] | 103 | Binary Tree Zigzag Level Order Traversal | [BinaryTreeZigzagLevelOrderTraversal](Data%20Structures/Tree/BinaryTreeZigzagLevelOrderTraversal) |
 | [ ] | 199 | Binary Tree Right Side View | [BinaryTreeRightSideView](Data%20Structures/Tree/BinaryTreeRightSideView) |
 | [ ] | 1448 | Count Good Nodes in Binary Tree | [CountGoodNodesInBinaryTree](Data%20Structures/Tree/CountGoodNodesInBinaryTree) |
