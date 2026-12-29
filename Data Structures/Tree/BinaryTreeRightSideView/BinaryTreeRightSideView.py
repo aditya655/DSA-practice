@@ -26,13 +26,24 @@ Constraints
 from typing import List, Optional
 
 # Definition for TreeNode (provided by LeetCode):
-# class TreeNode:
-#     def __init__(self, val=0, left=None, right=None):
-#         self.val = val
-#         self.left = left
-#         self.right = right
+class TreeNode:
+     def __init__(self, val=0, left=None, right=None):
+         self.val = val
+         self.left = left
+         self.right = right
 
 
 class Solution:
     def rightSideView(self, root: Optional[TreeNode]) -> List[int]:
-        pass
+        right = []
+        self.traverse(root,0,right)
+        return right
+
+    def traverse(self,node:Optional[TreeNode], depth:int, rightSide:[]) -> None:
+        if node is None: return
+
+        if depth == len(rightSide): rightSide.append(node.val)
+
+        self.traverse(node.right, depth+1, rightSide)
+        self.traverse(node.left, depth+1, rightSide)
+

@@ -32,6 +32,18 @@ import Common.TreeNode;
 
 class Solution {
     public List<Integer> rightSideView(TreeNode root) {
-        return new ArrayList<>(); // TODO
+       List<Integer> rightSide = new ArrayList<>();
+       traverseRight(root,0,rightSide);
+       return rightSide;
+    }
+
+    public void traverseRight(TreeNode node, int depth, List<Integer> right){
+        if(node == null) return;
+
+        if(depth == right.size()) right.add(node.val);
+        
+        traverseRight(node.right, depth+1, right);
+        traverseRight(node.left, depth+1, right);
+
     }
 }
