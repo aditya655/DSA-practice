@@ -97,7 +97,7 @@ Each problem folder has empty `.py`, `.cs`, `.cpp`, `.java` files.
 | [X] | 102 | Binary Tree Level Order Traversal | [BinaryTreeLevelOrderTraversal](Data%20Structures/Tree/BinaryTreeLevelOrderTraversal) |
 | [ ] | 103 | Binary Tree Zigzag Level Order Traversal | [BinaryTreeZigzagLevelOrderTraversal](Data%20Structures/Tree/BinaryTreeZigzagLevelOrderTraversal) |
 | [X] | 199 | Binary Tree Right Side View | [BinaryTreeRightSideView](Data%20Structures/Tree/BinaryTreeRightSideView) |
-| [ ] | 1448 | Count Good Nodes in Binary Tree | [CountGoodNodesInBinaryTree](Data%20Structures/Tree/CountGoodNodesInBinaryTree) |
+| [X] | 1448 | Count Good Nodes in Binary Tree | [CountGoodNodesInBinaryTree](Data%20Structures/Tree/CountGoodNodesInBinaryTree) |
 | [ ] | 98 | Validate Binary Search Tree | [ValidateBinarySearchTree](Data%20Structures/Tree/ValidateBinarySearchTree) |
 | [ ] | 114 | Flatten Binary Tree to Linked List | [FlattenBinaryTreeToLinkedList](Data%20Structures/Tree/FlattenBinaryTreeToLinkedList) |
 | [ ] | 366 | Find Leaves of Binary Tree | [FindLeavesOfBinaryTree](Data%20Structures/Tree/FindLeavesOfBinaryTree) |

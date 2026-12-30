@@ -32,6 +32,22 @@ import Common.TreeNode;
 
 class Solution {
     public int goodNodes(TreeNode root) {
-        return 0; // TODO
+        return dst(root,Integer.MIN_VALUE);
+    }
+
+    public int dst(TreeNode node, int max){
+
+        if(node == null) return 0;
+
+        int goodNodes = 0;
+        if(node.val >= max) goodNodes++;
+
+        max = Math.max(node.val,max);
+
+        goodNodes += dst(node.left,max);
+        goodNodes += dst(node.right,max);
+
+        return goodNodes;
+
     }
 }
